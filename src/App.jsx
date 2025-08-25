@@ -8,9 +8,10 @@ import { WalletAdapterNetwork } from "@solana/wallet-adapter-base";
 import {
   WalletModalProvider,
   WalletDisconnectButton,
+  WalletConnectButton,
   WalletMultiButton,
 } from "@solana/wallet-adapter-react-ui";
-
+import "@solana/wallet-adapter-react-ui/styles.css";
 
 
 function App() {
@@ -20,6 +21,8 @@ function App() {
     <ConnectionProvider endpoint="https://api.devnet.solana.com">
       <WalletProvider wallets={[]} autoConnect>
         <WalletModalProvider>
+         <WalletMultiButton></WalletMultiButton>
+          <WalletDisconnectButton></WalletDisconnectButton>
           <div>
              <h1>hi hello</h1>
           </div>
